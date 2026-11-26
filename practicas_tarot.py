@@ -13,7 +13,7 @@ CARPETA_CARTAS = "cartas"
 PROBABILIDAD_INVERSA = 0.35  # 35% de probabilidad de salir al revés
 
 st.set_page_config(page_title="Mazo de Tarot", page_icon="🔮", layout="wide")
-st.title("🔮 Mazo de Tarot Virtual")
+st.title("🔮 Tarot: Casos prácticos y mazo virtual")
 
 # Verifica la carpeta de cartas
 if not os.path.exists(CARPETA_CARTAS):
